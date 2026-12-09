@@ -121,12 +121,13 @@ Every link below is a **GitHub page whose title and first line name Dhairya Shar
 
 ---
 
-## 📦 Repositories — all 12 public repos
+## 📦 Repositories — my fav. public repos
 
 > A single index of everything on [`github.com/Panelv4`](https://github.com/Panelv4?tab=repositories). Descriptions reflect what is actually in each repository, including prototypes and early experiments.
 
 | Repository | Stack | What it is | State |
 | --- | --- | --- | --- |
+[`Cradel`](https://github.com/Panelv4/CRADEL) | Kotlin | Fill your device with life, the application enables your device to take over the your work | PRODUCTION GRADE |
 | [`Nayaya`](https://github.com/Panelv4/Nayaya) | Python | Deterministic rules-as-code legal analysis engine + citizen case-reporting portal | 🚩 Flagship |
 | [`aegisreview-ai-v2`](https://github.com/Panelv4/aegisreview-ai-v2) | Python | Offline static security analysis: 53 rules, SARIF, CI gate | 🧩 Team / collaborative |
 | [`OPS-prod`](https://github.com/Panelv4/OPS-prod) | TypeScript | OpsPilot release-candidate: agency engagement → invoice → payment workspace | 🧪 Release candidate |
@@ -134,25 +135,16 @@ Every link below is a **GitHub page whose title and first line name Dhairya Shar
 | [`ops`](https://github.com/Panelv4/ops) | Python, Flask | Original OpsPilot ERP / CRM / HRMS all-in-one prototype | 🧪 Prototype |
 | [`Light`](https://github.com/Panelv4/Light) | React, JavaScript | AI companion with side-by-side chat + HTML preview sandbox | 🧪 Prototype |
 | [`Social-Application-`](https://github.com/Panelv4/Social-Application-) | Flask, SQLite | Saransh Physiotherapy practice website with appointment booking + admin | 🧪 Prototype |
-| [`app.run`](https://github.com/Panelv4/app.run) | Python, Flask | Small Flask experiment auto-extracting a zipped brand asset pack | 🌱 Early experiment |
-| [`Dhairya-subdoamin`](https://github.com/Panelv4/Dhairya-subdoamin) | HTML | Minimal static HTML scratchpad / placeholder | 🌱 Early experiment |
-| [`Pishing`](https://github.com/Panelv4/Pishing) | Python | Early lab demo of fake-login credential-capture mechanics — educational only | ⚠️ Archive / remove |
-| [`ScriptDefaceV10`](https://github.com/Panelv4/ScriptDefaceV10) | HTML | Forked third-party defacement demo page | ⚠️ Fork / archive |
-| [`Deface-Webdav`](https://github.com/Panelv4/Deface-Webdav) | Python 2, HTML | Forked third-party WebDAV/Termux lab script | ⚠️ Fork / archive |
 
-### 🚩 [`Nayaya`](https://github.com/Panelv4/Nayaya) — deterministic Rules-as-Code legal analysis
+### 🚩 [`CRADEL`](https://github.com/Panelv4/CRADEL) — body and brain for your deivce.
 
-Flagship project. `nyayacode` is a dependency-free Python standard-library engine that **encodes a statute as data and makes the encoding prove itself**: selected Bharatiya Nyaya Sanhita 2023 provisions (ss. 100–105 and exceptions) and Motor Vehicles Act 1988 s. 185 become explicit, versioned rule packs. The same pack and facts always produce the same decision and digest — no model, no inference, no network call.
+CRADEL is an open-source project focused on making AI agents safer, more transparent, and accountable when interacting with digital environments. It introduces a human-supervised execution framework that separates AI-generated suggestions from actions the system is authorized to perform.
 
-- Exhaustive analysis of declared fact spaces: gaps, undeclared contentions, designed overrides, unreachable provisions, ambiguity sensitivity
-- Amendment-impact comparisons showing exactly which decisions change when a rule pack changes, with minimal witness examples
-- The BNS homicide pack covers **10,752 distinct cases**; repealing Exception 4 moves **256** decisions (2.38%), all `culpable_homicide → murder`
-- Citizen case-reporting portal concept: case reporting, revisions, human-gated disclosure, evidence-to-fact workflow, provenance-oriented audit records
-- Reported test coverage: 43 library tests, 125 portal tests, 150 end-to-end HTTP checks
-- **Limitations:** statutory packs are marked unreviewed and unvalidated by legal professionals; exhaustive analysis proves consistency only within the declared fact space, not legal correctness; the portal is a research prototype, not legal advice
+CRADEL follows a structured process: observe, reason, evaluate policies, seek approval when necessary, execute, and verify. Its architecture spans Android, an experimental desktop browser automation CLI, and an iOS prototype, supported by shared policy contracts and audit mechanisms.
 
-A separate **graded uncertainty module** (TRUE / FALSE / MAYBE / MIGHT_BE / MIGHT_NOT_BE / MAYBE_NOT mapped to UNKNOWN, fail-closed so uncertainty never becomes an established fact) is described in my portfolio as a standalone experiment and possible Nayaya extension — it is not integrated and not published as its own repo.
+The project's broader vision is to build trustworthy foundations for agentic AI, where autonomy is balanced with explicit permissions, verifiable actions, and meaningful human oversight.
 
+Models propose. Policy decides. People stay in control.
 ### 🧩 [`aegisreview-ai-v2`](https://github.com/Panelv4/aegisreview-ai-v2) — deterministic static security analysis
 
 An offline SAST tool: **53 rules, 22 languages, 43 CWEs**, taint/data-flow traces, a weighted 0–100 risk score, HTML/Markdown/SARIF 2.1.0 reports and a CI policy gate that can block a merge. No API key, no LLM, no network calls — the same input always produces the same report. The 2.0 rebuild replaced an earlier Flask/HTML shell that had routes but no analysis code with a single FastAPI app serving both API and UI, plus a real `Scan` + `Finding` data model with triage state and history. Collaborative/team project — individual contribution is not claimed exclusively.
