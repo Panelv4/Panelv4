@@ -101,7 +101,7 @@ These are local branch changes, not evidence that GitHub metadata or other repos
 | ops | Import succeeded only after manually supplying Flask/PyJWT. Temporary-copy smoke tests returned 200 for the home, dashboard, login and dashboard APIs; `/api/system/health` returned 404 because its blueprint is not registered. Existing CI runs are failing. |
 | TIP / Project-life | Local Android builds were not run because JDK/Android SDK are unavailable. Current main GitHub Actions Android build/test jobs passed. |
 | Light | `npm ci` failed with lockfile/package.json mismatch; no successful build is claimed. |
-| Research / legacy / profile documentation | No applicable automated tests. Unsafe legacy code was not executed. Portfolio and OpsPilot pages were retrieved successfully with the web reader. |
+| Research / legacy / profile documentation | No applicable automated tests. Unsafe legacy code was not executed. Portfolio and OpsPilot pages were retrieved successfully with the web reader. Profile Markdown/local links and SVG XML passed local checks; GitHub browser rendering of the new Mermaid diagram was not tested because this branch is not published. |
 
 ## Proposed metadata (not applied)
 
