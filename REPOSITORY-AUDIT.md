@@ -1,6 +1,7 @@
 # Panelv4 repository audit
 
-**Audit date:** 2026-12-18  
+**Audit date:** 2026-12-18
+
 **Scope:** the 20 public repositories visible to the configured GitHub connection. The connection showed no private repositories. Each accessible default branch was cloned read-only into a temporary audit workspace; tracked files, documentation, source/configuration, tests, CI and license/dependency manifests were inspected. Unsafe legacy code was read only for classification and was not executed.
 
 ## Access limitations
