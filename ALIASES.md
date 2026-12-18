@@ -23,7 +23,9 @@ The three public CVE Records credit the reporter as **`Panelv4`**:
 | --- | --- | --- | --- |
 | `CVE-2026-120213` | [GHSA-h3vp-4jfr-v364](https://github.com/fastify/fastify-http-proxy/security/advisories/GHSA-h3vp-4jfr-v364) | `Panelv4` | **Dhairya Sharma** (`vibecoder`) |
 | `CVE-2026-117518` | [GHSA-vp2r-3vgv-32g9](https://github.com/fastify/fastify-reply-from/security/advisories/GHSA-vp2r-3vgv-32g9) | `Panelv4` | **Dhairya Sharma** (`vibecoder`) |
-| `CVE-2026-116592` | [GHSA-mqg3-3v4r-cm32](https://github.com/nodejs/undici/security/advisories/GHSA-mqg3-3v4r-cm32) | `Panelv4`, `w116tjb` | **Dhairya Sharma** (`vibecoder`) + `w116tjb` |
+| `CVE-2026-116592` | [GHSA-mqg3-3v4r-cm32](https://github.com/nodejs/undici/security/advisories/GHSA-mqg3-3v4r-cm32) | `Panelv4`, `w116tjb`, `sshcurity` | **Dhairya Sharma** (`vibecoder`) + `w116tjb` + `sshcurity` |
+
+**Credit correction (checked 2026-12-18):** the official undici advisory also lists `sshcurity` as a reporter. The signed identity attestation predates that correction and should be reviewed before being used as a complete reporter list; its signed text was not altered here.
 
 **Suggested citation:** *Dhairya Sharma (GitHub: Panelv4, HackerOne: vibecoder), reporter, CVE-2026-120213 / CVE-2026-117518 / CVE-2026-116592, OpenJS Foundation CNA, November 2026.*
 
@@ -32,7 +34,7 @@ The three public CVE Records credit the reporter as **`Panelv4`**:
 All of the following are controlled by the same person and state the same mapping:
 
 - [`github.com/Panelv4`](https://github.com/Panelv4) — display name **Dhairya Sharma**, bio names both handles
-- [`Panelv4/Panelv4` profile README](https://github.com/Panelv4/Panelv4) — attribution table
+- [`Panelv4/Panelv4` profile README](https://github.com/Panelv4/Panelv4) — AI Product Builder positioning and verified security-research summary
 - [`IDENTITY-ATTESTATION.md`](https://github.com/Panelv4/Panelv4/blob/main/IDENTITY-ATTESTATION.md) — signed statement from the account
 - [`CVE-Research-Dhairya-Sharma`](https://github.com/Panelv4/CVE-Research-Dhairya-Sharma) — repo name + description + README
 - [`FINDINGS.md`](https://github.com/Panelv4/CVE-Research-Dhairya-Sharma/blob/main/FINDINGS.md) — findings index with GitHub links
